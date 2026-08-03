@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- GetToolver 工具箱 LOGO（方案B 渐变色块） -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <!-- 背景：垂直渐变深青 -->
+  <rect width="32" height="32" rx="9" fill="url(#bg)"/>
+  <!-- 把手：亮色块 -->
+  <path d="M13 6h6a2 2 0 0 1 2 2v2h-10V8a2 2 0 0 1 2-2z" fill="#5eead4"/>
+  <!-- 箱盖：渐变 -->
+  <rect x="4" y="11" width="24" height="6" rx="2" fill="url(#body)"/>
+  <!-- 箱体：深色块 -->
+  <rect x="5" y="17" width="22" height="9" rx="2.5" fill="#0f766e"/>
+  <!-- 锁扣：白块 -->
+  <rect x="14.5" y="14" width="3" height="4.5" rx="1" fill="#ffffff" opacity="0.95"/>
+</svg>
