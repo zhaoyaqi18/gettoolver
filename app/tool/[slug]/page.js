@@ -121,7 +121,7 @@ export default function ToolPage({ params }) {
       </header>
 
       {/* Pros / Cons */}
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 sm:gap-5">
         <div className="card">
           <h2 className="mb-3 flex items-center gap-2 font-semibold text-ink">
             <span className="text-emerald-600">✓</span> Pros
@@ -146,7 +146,7 @@ export default function ToolPage({ params }) {
       )}
 
       {/* Best for / Not for */}
-      <div className="mt-5 grid gap-5 sm:grid-cols-2">
+      <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-2 sm:gap-5">
         <div className="card bg-emerald-50/50">
           <h3 className="mb-1.5 font-semibold text-emerald-800">Best for</h3>
           <p className="text-sm text-ink-light">{tool.best_for}</p>
@@ -179,7 +179,7 @@ export default function ToolPage({ params }) {
       {related.length > 0 && (
         <div className="mt-10">
           <h2 className="mb-4 text-lg font-bold text-ink">More {cat?.name}</h2>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
             {related.map(t => <ToolCard key={t.slug} tool={t} />)}
           </div>
         </div>

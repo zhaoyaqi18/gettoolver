@@ -90,7 +90,7 @@ export default function BestPage({ params }) {
       <h1 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">{topic.title}</h1>
       <p className="mt-3 text-sm leading-relaxed text-ink-light sm:text-base">{topic.intro}</p>
 
-      <div className="mt-8 grid gap-5 sm:grid-cols-2">
+      <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-2 sm:gap-5">
         {tools.map((tool, i) => (
           <div key={tool.slug}>
             <div className="mb-2 flex items-center gap-2">
