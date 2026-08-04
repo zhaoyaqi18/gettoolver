@@ -1,5 +1,33 @@
 // 健康/生活计算工具分类数据
 export const HEALTH_TOOLS = [
+  {
+    slug: 'labprivacy',
+    name: 'LabPrivacy',
+    tagline: 'Check blood test values against reference ranges — 100% private, runs entirely in your browser.',
+    url: 'https://labprivacy.com',
+    is_own_product: true,
+    pricing: 'free',
+    requires_signup: false,
+    local_processing: true,
+    rating: 4.6,
+    rating_note: 'Personal hands-on rating (2026-08). Instant local reference-range lookup across 24 common lab tests.',
+    pros: [
+      'Your lab values never leave your browser — 100% local processing',
+      '24 common tests: CBC, lipids, glucose, liver, kidney, thyroid, iron, electrolytes',
+      'Unit conversion built in (mmol/L ⇄ mg/dL)',
+      'No sign-up, no upload, free',
+    ],
+    cons: [
+      'Reference ranges vary by laboratory — always check your own report',
+      'Educational reference only, not a diagnostic tool',
+    ],
+    best_for: 'Users who just got a blood test report and want to quickly check what each value means against typical ranges — without uploading sensitive health data anywhere.',
+    not_for: 'Users seeking medical diagnosis or treatment advice.',
+    tags: ['health', 'blood-test', 'lab-values', 'reference-range', 'local', 'privacy', 'free'],
+    added_date: '2026-08-04',
+    updated_date: '2026-08-04',
+    comparisons: [],
+  },
   { slug: 'bmi', name: 'BMI Calculator', tagline: 'Calculate your Body Mass Index and understand the categories.', url: 'https://www.calculator.net/bmi-calculator.html', is_own_product: false, pricing: 'free', requires_signup: false, local_processing: false, rating: 4.1, rating_note: 'Personal hands-on rating (2026-08). Simple BMI with clear category breakdown.', pros: ['Instant BMI calculation', 'Free, no account', 'Clear categories'], cons: ['BMI has known limitations', 'Server-side'], best_for: 'Users checking their BMI quickly.', not_for: 'Users wanting health advice (BMI is not diagnosis).', tags: ['health', 'bmi', 'calculator', 'free'], added_date: '2026-08-02', updated_date: '2026-08-02', comparisons: [] },
   { slug: 'caloriecalc', name: 'Calorie Calculator', tagline: 'Estimate daily calorie needs based on age, weight, and activity.', url: 'https://www.calculator.net/calorie-calculator.html', is_own_product: false, pricing: 'free', requires_signup: false, local_processing: false, rating: 4.1, rating_note: 'Personal hands-on rating (2026-08). Standard TDEE estimation with multiple formulas.', pros: ['Multiple formulas', 'Activity levels', 'Free, no account'], cons: ['Estimates only', 'Server-side'], best_for: 'Users tracking weight goals.', not_for: 'Users needing medical advice.', tags: ['health', 'calories', 'calculator', 'free'], added_date: '2026-08-02', updated_date: '2026-08-02', comparisons: [] },
   { slug: 'sleepcycle', name: 'Sleep Cycle Calculator', tagline: 'Find the best bedtime or wake time using sleep cycles.', url: 'https://www.sleepcalculator.com', is_own_product: false, pricing: 'free', requires_signup: false, local_processing: true, rating: 4.3, rating_note: 'Personal hands-on rating (2026-08). Quick sleep-cycle math to wake up refreshed.', pros: ['Sleep cycle calculation', 'Free, runs in browser', 'Simple'], cons: ['Estimate only', 'Basic tool'], best_for: 'Users optimizing sleep timing.', not_for: 'Users wanting sleep tracking apps.', tags: ['health', 'sleep', 'calculator', 'free', 'local'], added_date: '2026-08-02', updated_date: '2026-08-02', comparisons: [] },
