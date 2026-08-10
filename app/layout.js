@@ -37,6 +37,16 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        {/* Google Analytics 4（矩阵统一 ID） */}
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-N9MCRW56C6" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-N9MCRW56C6');`,
+          }}
+        />
         {/* 静态 JSON schema，非用户输入，无 XSS 风险 */}
         <script
           type="application/ld+json"

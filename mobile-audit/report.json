@@ -1,0 +1,490 @@
+[
+  {
+    "name": "paltool",
+    "url": "https://paltool.cc/",
+    "ok": true,
+    "error": null,
+    "title": "PalTool - Ultimate Palworld Breeding Calculator & Breeding Guide",
+    "ready": "complete",
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "overflowX": false,
+    "hasViewport": true,
+    "offenders": [],
+    "smallClickables": [
+      {
+        "tag": "button",
+        "cls": "",
+        "w": 93,
+        "h": 28
+      },
+      {
+        "tag": "a",
+        "cls": "",
+        "w": 89,
+        "h": 16
+      }
+    ],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\paltool.png",
+    "secs": 8.7
+  },
+  {
+    "name": "compressio",
+    "url": "https://compressio.cc/",
+    "ok": true,
+    "error": null,
+    "title": "Free Online Image Tools — Compress, Convert, Crop, Resize, Rotate",
+    "ready": "complete",
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "overflowX": false,
+    "hasViewport": true,
+    "offenders": [],
+    "smallClickables": [
+      {
+        "tag": "a",
+        "cls": "flex shrink-0 items-center gap-2 text-lg font-bold",
+        "w": 146,
+        "h": 28
+      },
+      {
+        "tag": "a",
+        "cls": "text-gray-500 hover:text-blue-600 hover:underline",
+        "w": 51,
+        "h": 16
+      },
+      {
+        "tag": "a",
+        "cls": "text-gray-500 hover:text-blue-600 hover:underline",
+        "w": 73,
+        "h": 16
+      },
+      {
+        "tag": "a",
+        "cls": "text-gray-500 hover:text-blue-600 hover:underline",
+        "w": 54,
+        "h": 16
+      },
+      {
+        "tag": "a",
+        "cls": "text-blue-600 hover:underline",
+        "w": 54,
+        "h": 15
+      }
+    ],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\compressio.png",
+    "secs": 6.1
+  },
+  {
+    "name": "bakingtab",
+    "url": "https://bakingtab.com/",
+    "ok": true,
+    "error": null,
+    "title": "BakingTab — Baking Conversion Made Beautiful",
+    "ready": "complete",
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "overflowX": false,
+    "hasViewport": true,
+    "offenders": [],
+    "smallClickables": [
+      {
+        "tag": "a",
+        "cls": "hover:text-cream transition-colors",
+        "w": 41,
+        "h": 20
+      },
+      {
+        "tag": "a",
+        "cls": "hover:text-cream transition-colors",
+        "w": 63,
+        "h": 20
+      }
+    ],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\bakingtab.png",
+    "secs": 8.7
+  },
+  {
+    "name": "xingqingjixie",
+    "url": "https://xingqingjixie.com/",
+    "ok": true,
+    "error": null,
+    "title": "xingqingjixie.com",
+    "ready": "complete",
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "overflowX": false,
+    "hasViewport": true,
+    "offenders": [],
+    "smallClickables": [
+      {
+        "tag": "a",
+        "cls": "",
+        "w": 112,
+        "h": 20
+      }
+    ],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\xingqingjixie.png",
+    "secs": 8.9
+  },
+  {
+    "name": "taijibalance",
+    "url": "https://taijibalance.com/",
+    "ok": true,
+    "error": null,
+    "title": "太极平衡·阴阳平衡球",
+    "ready": "complete",
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "overflowX": false,
+    "hasViewport": true,
+    "offenders": [],
+    "smallClickables": [],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\taijibalance.png",
+    "secs": 7.2
+  },
+  {
+    "name": "dtsgen",
+    "url": "https://dtsgen.com/",
+    "ok": true,
+    "error": null,
+    "title": "DTS 生成器 — 免费 Discord 时间戳工具",
+    "ready": "complete",
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "overflowX": false,
+    "hasViewport": true,
+    "offenders": [],
+    "smallClickables": [
+      {
+        "tag": "a",
+        "cls": "inline-flex items-center gap-1.5 rounded-full bg-g",
+        "w": 72,
+        "h": 32
+      },
+      {
+        "tag": "a",
+        "cls": "rounded-full bg-[#5865F2] px-4 py-2 text-xs font-s",
+        "w": 80,
+        "h": 32
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full border border-white/10 bg-white/[0.04",
+        "w": 50,
+        "h": 26
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full border border-white/10 bg-white/[0.04",
+        "w": 74,
+        "h": 26
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full border border-white/10 bg-white/[0.04",
+        "w": 69,
+        "h": 26
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full border border-white/10 bg-white/[0.04",
+        "w": 62,
+        "h": 26
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full border border-[#5865F2]/50 bg-[#5865F",
+        "w": 153,
+        "h": 27
+      },
+      {
+        "tag": "a",
+        "cls": "text-[#57F287] hover:underline",
+        "w": 54,
+        "h": 15
+      }
+    ],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\dtsgen.png",
+    "secs": 6.6
+  },
+  {
+    "name": "hidechar",
+    "url": "https://hidechar.com/",
+    "ok": true,
+    "error": null,
+    "title": "HideChar — 隐形字符与空白文本生成器",
+    "ready": "complete",
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "overflowX": false,
+    "hasViewport": true,
+    "offenders": [],
+    "smallClickables": [
+      {
+        "tag": "button",
+        "cls": "rounded border border-[#3d4d3a] bg-white/[0.03] px",
+        "w": 117,
+        "h": 31
+      },
+      {
+        "tag": "a",
+        "cls": "text-[#38BDF8] hover:underline",
+        "w": 48,
+        "h": 13
+      },
+      {
+        "tag": "a",
+        "cls": "text-[#A78BFA] hover:underline",
+        "w": 67,
+        "h": 13
+      },
+      {
+        "tag": "a",
+        "cls": "text-[#00FF41] hover:underline",
+        "w": 42,
+        "h": 13
+      },
+      {
+        "tag": "a",
+        "cls": "text-[#00FF41] hover:underline",
+        "w": 48,
+        "h": 13
+      }
+    ],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\hidechar.png",
+    "secs": 7.0
+  },
+  {
+    "name": "headlinecap",
+    "url": "https://headlinecap.com/",
+    "ok": true,
+    "error": null,
+    "title": "HeadlineCap — 标题转换工具（AP、APA、芝加哥及MLA）",
+    "ready": "complete",
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "overflowX": false,
+    "hasViewport": true,
+    "offenders": [],
+    "smallClickables": [
+      {
+        "tag": "a",
+        "cls": "inline-flex items-center gap-1.5 rounded-full bg-g",
+        "w": 72,
+        "h": 32
+      },
+      {
+        "tag": "a",
+        "cls": "rounded-full bg-[#232120] px-4 py-2 text-xs font-s",
+        "w": 80,
+        "h": 32
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full px-3.5 py-1 text-[12px] font-semibold",
+        "w": 76,
+        "h": 26
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full px-3.5 py-1 text-[12px] font-semibold",
+        "w": 88,
+        "h": 26
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full border px-3.5 py-1.5 text-[12px] font",
+        "w": 98,
+        "h": 32
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full border px-3.5 py-1.5 text-[12px] font",
+        "w": 66,
+        "h": 32
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full border px-3.5 py-1.5 text-[12px] font",
+        "w": 54,
+        "h": 32
+      },
+      {
+        "tag": "button",
+        "cls": "rounded-full border px-3.5 py-1.5 text-[12px] font",
+        "w": 54,
+        "h": 32
+      }
+    ],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\headlinecap.png",
+    "secs": 3.9
+  },
+  {
+    "name": "arcanaflux",
+    "url": "https://arcanaflux.app/",
+    "ok": true,
+    "error": null,
+    "title": "Arcana Flux — An Oracle Deck of 64 Archetypes",
+    "ready": "complete",
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "overflowX": false,
+    "hasViewport": true,
+    "offenders": [],
+    "smallClickables": [
+      {
+        "tag": "a",
+        "cls": "font-display text-[10px] sm:text-xs tracking-[0.3e",
+        "w": 112,
+        "h": 35
+      },
+      {
+        "tag": "a",
+        "cls": "flex flex-col items-center gap-1.5",
+        "w": 36,
+        "h": 36
+      },
+      {
+        "tag": "button",
+        "cls": "text-gold-dim/60 hover:text-gold transition-colors",
+        "w": 14,
+        "h": 34
+      },
+      {
+        "tag": "a",
+        "cls": "font-display text-[10px] sm:text-xs tracking-[0.3e",
+        "w": 26,
+        "h": 35
+      },
+      {
+        "tag": "a",
+        "cls": "underline underline-offset-2 hover:text-cream-dim/",
+        "w": 24,
+        "h": 14
+      },
+      {
+        "tag": "a",
+        "cls": "underline underline-offset-2 hover:text-cream-dim/",
+        "w": 84,
+        "h": 14
+      }
+    ],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\arcanaflux.png",
+    "secs": 5.8
+  },
+  {
+    "name": "pdfslim",
+    "url": "https://pdfslim.app/",
+    "ok": true,
+    "error": null,
+    "title": "PDF Slim — Compress PDF to Exact Size Online Free (No Upload)",
+    "ready": "complete",
+    "innerWidth": 501,
+    "scrollWidth": 501,
+    "overflowX": true,
+    "hasViewport": true,
+    "offenders": [
+      {
+        "tag": "div",
+        "cls": "hero-copy",
+        "right": 500,
+        "w": 476
+      },
+      {
+        "tag": "h1",
+        "cls": "",
+        "right": 500,
+        "w": 476
+      },
+      {
+        "tag": "p",
+        "cls": "hero-sub",
+        "right": 500,
+        "w": 476
+      },
+      {
+        "tag": "ul",
+        "cls": "hero-features",
+        "right": 500,
+        "w": 476
+      },
+      {
+        "tag": "li",
+        "cls": "",
+        "right": 500,
+        "w": 228
+      },
+      {
+        "tag": "div",
+        "cls": "",
+        "right": 452,
+        "w": 151
+      },
+      {
+        "tag": "strong",
+        "cls": "",
+        "right": 452,
+        "w": 151
+      },
+      {
+        "tag": "span",
+        "cls": "",
+        "right": 452,
+        "w": 151
+      }
+    ],
+    "smallClickables": [
+      {
+        "tag": "a",
+        "cls": "brand",
+        "w": 118,
+        "h": 32
+      },
+      {
+        "tag": "button",
+        "cls": "theme-toggle",
+        "w": 38,
+        "h": 38
+      },
+      {
+        "tag": "a",
+        "cls": "hero-link",
+        "w": 103,
+        "h": 23
+      },
+      {
+        "tag": "button",
+        "cls": "file-remove",
+        "w": 21,
+        "h": 22
+      },
+      {
+        "tag": "button",
+        "cls": "preset",
+        "w": 74,
+        "h": 34
+      },
+      {
+        "tag": "button",
+        "cls": "preset active",
+        "w": 81,
+        "h": 34
+      },
+      {
+        "tag": "button",
+        "cls": "preset",
+        "w": 81,
+        "h": 34
+      },
+      {
+        "tag": "button",
+        "cls": "preset",
+        "w": 81,
+        "h": 34
+      }
+    ],
+    "screenshot": "E:/项目/toolprivacy/mobile-audit\\pdfslim.png",
+    "secs": 4.8
+  }
+]
